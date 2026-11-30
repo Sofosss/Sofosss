@@ -1,6 +1,8 @@
 PhD Student at the [Computer Engineering and Informatics Department (CEID)](https://www.ceid.upatras.gr/en/home/), University of Patras, Greece, under the supervision of Associate Professor [Panagiotis Hadjidoukas](https://www.ceid.upatras.gr/webpages/faculty/phadjido/) at the Laboratory of High-Performance Computing (HPCLab). 
 
-My research focuses on high-performance computing, with an emphasis on high-level asynchronous many-task (AMT) programming models, out-of-core parallel processing for scientific computing, and high-throughput data pipelines for scalable machine learning. Through my work, I aim to make HPC accessible to everyone, not just domain experts.
+My research focuses on high-performance computing, with an emphasis on high-level asynchronous many-task (AMT) programming models, out-of-core parallel processing for scientific computing, and high-throughput data pipelines for scalable machine learning. 
+
+Through my work, I aim to make HPC accessible to everyone, not just domain experts.
 
 ### Research Software
 - [**Torcalia.jl**](https://github.com/CEID-HPCLAB/Torcalia.jl): An MPI-based Runtime System for Asynchronous Task Parallelism in Julia ([*arXiv preprint*](https://arxiv.org/pdf/2611.30776), 2026).
